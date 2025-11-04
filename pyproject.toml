@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "langfuse-demo"
+version = "0.1.0"
+description = "Demo project for tracking LangGraph execution with Langfuse"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "langfuse_demo", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langfuse = "^2.60.3"
+langgraph = "^0.2.39"
+langchain = "^0.3.4"
+langchain-community = "^0.3.3"
+langchain-openai = "^0.3.27"
+python-dotenv = "^1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+ipython = "^8.12.0"
+
+[tool.poetry.scripts]
+langfuse-demo = "langfuse_demo.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
